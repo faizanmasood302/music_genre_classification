@@ -12,15 +12,15 @@ import os
 # -----------------------
 # Load Models
 # -----------------------
-rf_model = pickle.load(open("Models/rf_model.pkl", "rb"))
-scaler = pickle.load(open("Models/scaler.pkl", "rb"))
-encoder = pickle.load(open("Models/label_encoder.pkl", "rb"))
+rf_model = pickle.load(open("../Models/rf_model.pkl", "rb"))
+scaler = pickle.load(open("../Models/scaler.pkl", "rb"))
+encoder = pickle.load(open("../Models/label_encoder.pkl", "rb"))
 
-cnn_model = tf.keras.models.load_model("Models/cnn_model.h5")
-vgg16_model = tf.keras.models.load_model("Models/vgg16_model.h5")
+cnn_model = tf.keras.models.load_model("../Models/cnn_model.h5")
+vgg16_model = tf.keras.models.load_model("../Models/vgg16_model.h5")
 
 
-with open("Models/class_indices.json", "r") as f:
+with open("../Models/class_indices.json", "r") as f:
     class_indices = json.load(f)
 
 inv_class_indices = {v: k for k, v in class_indices.items()}
